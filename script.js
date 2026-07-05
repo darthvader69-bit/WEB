@@ -193,7 +193,7 @@ if(aday()){
 document.body.appendChild(pd2);
 }
 
-pd3.innerHTML="<center> <h3 style='color:white'>•Message•<h3> </center><br>This is a website to get access to victims be cautious <b style='color:red'> A77 3LIK </b>CLICK ME<a href='https://www.youtube.com/watch?v=sLlGEUO_EGE' style='color:#0f8;'>GitHub</a>. Reselling , Changing Brand Name , Logo  of free version are strictly prohibited.";
+pd3.innerHTML="<center> <h3 style='color:white'>•Message•<h3> </center><br>This is a website to get access to victims be cautious <b style='color:red'> A77 3LIK </b><a href='https://www.youtube.com/shorts/9cHaKI9Frmc' style='color:#0f8;'>CLICK ME</a>. Reselling , Changing Brand Name , Logo  of free version are strictly prohibited.";
 pd3.innerHTML+="<br><center><button onclick='this.parentElement.parentElement.parentElement.style.display="+'"none"'+"' style='margin-top:5px;color:white;background:#001;border:1px solid #160dbb;border-radius:5px;height:30px;width:150px;margin-bottom:10px;'> I Understand</button><br><u style='color:grey;font-size:15px;' onclick='dnd(this);'>Hide this notice for a day</u>";
 pd2.appendChild(pd3);
 function dnd(m){
